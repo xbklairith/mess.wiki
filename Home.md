@@ -1,0 +1,1 @@
+Auto-generate commit message based on git diff
